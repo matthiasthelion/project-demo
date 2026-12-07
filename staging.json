@@ -1,12 +1,12 @@
 {
   "moi_truong":     "staging",
   "nhanh":          "staging",
-  "commit":         "6504c04e0c0b78c1bc74ba4980991b4f6b8f4091",
-  "commit_ngan":    "6504c04",
+  "commit":         "b6000ecc00eba68623a4e7aef341036eb3a693b0",
+  "commit_ngan":    "b6000ec",
   "nhan_phien_ban": "snapshot",
   "cong":           "8101",
   "nguoi_day":      "matthiasthelion",
-  "thoi_diem":      "16/11/2026 19:12:36",
-  "thoi_diem_iso":  "2026-11-16T12:12:36Z",
-  "link_run":       "https://github.com/matthiasthelion/project-demo/actions/runs/43864269847"
+  "thoi_diem":      "07/12/2026 18:25:17",
+  "thoi_diem_iso":  "2026-12-07T11:25:17Z",
+  "link_run":       "https://github.com/matthiasthelion/project-demo/actions/runs/47809712245"
 }
